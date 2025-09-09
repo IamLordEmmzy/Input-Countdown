@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Input Countdown</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-img"></div>
+    <div class="container">
+      <h1 class="start countdown">Countdown Timer</h1>
+      <div class="date">
+        <h1 id="demo">00: 00: 00: 00</h1>
+        <h2>Type Any Date With This Format Below</h2>
+        <h4>Jan 1, 2023</h4>
+        <input type="text" id="date" name="date" placeholder="Type A Date" />
+      </div>
+      <button onclick="countDown()" id="btn">START COUNTDOWN</button>
+      <div class="note">
+        <h5>NOTE: MAKE SURE IT IS A CURRENT DATE</h5>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

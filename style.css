@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins";
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-image: url(New\ Project.jpg);
+  background-size: cover;
+  color: rgb(0, 0, 0);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  padding: 4rem;
+  justify-content: center;
+  z-index: 999;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 1px 1px 10px 1px rgba(0, 0, 0, 1);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-radius: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* @property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.container::after,
+.container::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-image: conic-gradient(#ff4545, #00ff99, #006aff, #ff0095, #ff4545);
+  top: 0;
+  left: 0;
+  z-index: -1;
+  border-radius: 2rem;
+  padding: 0.4rem;
+  animation: 3s spin linear infinite;
+} */
+
+.container::before {
+  filter: blur(1rem);
+}
+
+.container h1 {
+  font-size: 3rem;
+  margin: 0.3rem;
+}
+
+.date {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.date h1 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+input {
+  background: none;
+  outline: none;
+  border: 0.2px solid rgba(0, 0, 0, 0.2);
+  padding: 0.4rem;
+  transition: 0.5s;
+}
+
+button {
+  padding: 0.6rem;
+  background: none;
+  list-style: none;
+  transition: 0.5s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  border-radius: 1rem;
+  font-weight: 600;
+}
+
+input:hover {
+  transform: scale(1.1);
+  border-radius: 1rem;
+}
+
+@keyframes spin {
+  from {
+    --angle: 0deg;
+  }
+
+  to {
+    --angle: 360deg;
+  }
+}
+
+input:focus ~ label,
+input:valid ~ label {
+  top: -5px;
+}
